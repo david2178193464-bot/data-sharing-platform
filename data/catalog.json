@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "数据共享平台",
+    "subtitle": "法规 · 规范标准 · 图集 · 规章制度 · 培训资源 · 标准化",
+    "updated_at": "2026-12-19 16:40:00",
+    "version": 1
+  },
+  "admin": {
+    "username": "ctgs888888",
+    "password_hash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f"
+  },
+  "tree": [
+    {
+      "id": "law",
+      "name": "法规",
+      "children": [
+        {
+          "id": "law_dept",
+          "name": "各委部",
+          "children": []
+        },
+        {
+          "id": "law_local",
+          "name": "地方",
+          "children": [
+            {
+              "id": "law_local_prov",
+              "name": "各省",
+              "children": []
+            },
+            {
+              "id": "law_local_city",
+              "name": "各市",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "std",
+      "name": "规范标准",
+      "children": [
+        {
+          "id": "std_design",
+          "name": "设计",
+          "children": [
+            {"id": "std_design_road", "name": "公路", "children": []},
+            {"id": "std_design_build", "name": "建筑", "children": []},
+            {"id": "std_design_municipal", "name": "市政", "children": []},
+            {"id": "std_design_water", "name": "水利", "children": []},
+            {"id": "std_design_rail", "name": "铁路", "children": []},
+            {"id": "std_design_survey", "name": "测量", "children": []}
+          ]
+        },
+        {
+          "id": "std_accept",
+          "name": "验收",
+          "children": [
+            {"id": "std_accept_road", "name": "公路", "children": []},
+            {"id": "std_accept_build", "name": "建筑", "children": []},
+            {"id": "std_accept_municipal", "name": "市政", "children": []},
+            {"id": "std_accept_water", "name": "水利", "children": []},
+            {"id": "std_accept_rail", "name": "铁路", "children": []},
+            {"id": "std_accept_survey", "name": "测量", "children": []}
+          ]
+        },
+        {"id": "std_general", "name": "通用", "children": []},
+        {
+          "id": "std_construct",
+          "name": "施工与技术",
+          "children": [
+            {"id": "std_construct_road", "name": "公路", "children": []},
+            {"id": "std_construct_build", "name": "建筑", "children": []},
+            {"id": "std_construct_municipal", "name": "市政", "children": []},
+            {"id": "std_construct_water", "name": "水利", "children": []},
+            {"id": "std_construct_rail", "name": "铁路", "children": []},
+            {"id": "std_construct_survey", "name": "测量", "children": []}
+          ]
+        },
+        {"id": "std_safety", "name": "安全", "children": []},
+        {"id": "std_special", "name": "特种", "children": []},
+        {"id": "std_data", "name": "资料", "children": []}
+      ]
+    },
+    {"id": "atlas", "name": "图集", "children": []},
+    {"id": "rules", "name": "规章制度", "children": []},
+    {"id": "training", "name": "培训资源", "children": []},
+    {"id": "standard", "name": "标准化", "children": []}
+  ],
+  "files": [
+    {
+      "id": "f_demo_001",
+      "cat_id": "std_design_road",
+      "name": "【示例】公路工程技术标准 JTG B01-2014",
+      "code": "JTG B01-2014",
+      "year": "2014",
+      "note": "示例数据：请在管理后台替换或删除",
+      "url": "https://pan.baidu.com/",
+      "pwd": "abcd",
+      "access": "download",
+      "added_at": "2026-12-19 16:40:00"
+    },
+    {
+      "id": "f_demo_002",
+      "cat_id": "law_dept",
+      "name": "【示例】建设工程质量管理条例",
+      "code": "国务院令第279号",
+      "year": "2000",
+      "note": "示例数据：仅在线浏览演示",
+      "url": "https://pan.baidu.com/",
+      "pwd": "abcd",
+      "access": "preview",
+      "added_at": "2026-12-19 16:40:00"
+    },
+    {
+      "id": "f_demo_003",
+      "cat_id": "atlas",
+      "name": "【示例】国家建筑标准设计图集 22G101-1",
+      "code": "22G101-1",
+      "year": "2022",
+      "note": "示例数据：请在管理后台替换或删除",
+      "url": "https://pan.baidu.com/",
+      "pwd": "abcd",
+      "access": "download",
+      "added_at": "2026-12-19 16:40:00"
+    }
+  ]
+}
